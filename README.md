@@ -6,18 +6,18 @@ I build production **AI/LLM systems**, **mathematical optimization & scheduling 
 
 ---
 
-### What I Work On
-- **Decision-Focused Learning (DFL) & Operations Research:** Predict-then-optimize pipelines for discrete choice, facility location, and industrial scheduling.
-- **Production AI & Backend Systems:** Python (`FastAPI`, `PyTorch`, `SciPy`, `OR-Tools`), TypeScript/React/Next.js, PostgreSQL, Docker, Linux/DevOps.
+### Core Focus
+- **Decision-Focused Learning (DFL) & Operations Research:** Predict-then-optimize pipelines for discrete choice, facility location, and industrial batch scheduling.
+- **Full-Stack & AI Engineering:** Python (`FastAPI`, `Django/DRF`, `PyTorch`, `SciPy`, `Scikit-learn`, `CuPy`), Java 21 (`Spring Boot 3`), TypeScript/React 18/Next.js, PostgreSQL, Docker, Kubernetes.
 - **Technical & Product Leadership:**
-  - **Tech Lead** @ Gamein — leading engineering delivery, architecture, and AI-assisted workflows.
-  - **Co-Founder & Backend/DevOps Architect** @ Acharehban — designed and operated backend services, infrastructure, and product growth loops.
+  - **Head of Technical Team** @ Gamein — leading 4-service microservices architecture (`Java 21`, `Spring Boot 3`, `PostgreSQL 16`, `React 18`).
+  - **Co-Founder & Lead Backend/DevOps Architect** @ Acharehban — built scalable backend services, Kubernetes/Docker infra, and AI-assisted workflows.
 
 ---
 
-### Featured Repositories
-- [**banbury-aps-optimizer**](https://github.com/arashae/banbury-aps-optimizer) — Advanced Planning & Scheduling (APS) optimizer for industrial manufacturing (hierarchical demand service, Large Neighborhood Search, runtime workload benchmarks, and regression suite).
-- **dfl-choice-benchmark** *(publishing clean benchmark suite)* — Decision-Focused Learning benchmarks for discrete choice and facility-location optimization (`SCDTG`, `MCC-DFL`, pairwise/listwise methods).
+### Pinned Repositories
+- [**banbury-aps-optimizer**](https://github.com/arashae/banbury-aps-optimizer) — Industrial Advanced Planning & Scheduling (APS) optimizer with hierarchical demand service, Large Neighborhood Search, workload benchmarks, and regression tests.
+- [**dfl-choice-benchmark**](https://github.com/arashae/dfl-choice-benchmark) — Decision-Focused Learning (DFL) benchmark suite for discrete choice, facility location, newsvendor, knapsack, and energy scheduling.
 
 ---
 
