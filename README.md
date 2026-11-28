@@ -11,7 +11,7 @@ I build production **AI/LLM systems**, **mathematical optimization & scheduling 
 - **Full-Stack & AI Engineering:** Python (`FastAPI`, `Django/DRF`, `PyTorch`, `SciPy`, `Scikit-learn`, `CuPy`), Java 21 (`Spring Boot 3`), TypeScript/React 18/Next.js, PostgreSQL, Docker, Kubernetes.
 - **Technical & Product Leadership:**
   - **Head of Technical Team** @ Gamein — leading 4-service microservices architecture (`Java 21`, `Spring Boot 3`, `PostgreSQL 16`, `React 18`).
-  - **Co-Founder & Lead Backend/DevOps Architect** @ Acharehban — built scalable backend services, Kubernetes/Docker infra, and AI-assisted workflows.
+  - **Co-Founder, Senior Product Manager & Lead Backend/DevOps Architect** @ Acharehban — driving product roadmap, scalable backend services, Kubernetes/Docker infra, and AI-assisted workflows.
 
 ---
 
